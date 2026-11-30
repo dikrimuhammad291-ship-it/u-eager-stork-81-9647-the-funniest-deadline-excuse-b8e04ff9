@@ -1,0 +1,27 @@
+# The Funniest Deadline Excuse
+
+A small Node.js program (no external dependencies) that writes a single
+line — the funniest excuse a human gives for missing a deadline — to
+`$OUTPUT_DIR/entry.txt` (default `/output`).
+
+## The entry
+
+> Sorry I'm late, my toddler renamed the file 'poop', deleted it, and laughed like a tiny villain.
+
+96 characters. It is a spoken apology for being late, with a concrete
+human detail (a toddler, a file renamed "poop", deleted on purpose) and a
+surprising twist at the end (the laugh "like a tiny villain") — fresher
+than the familiar dog-ate-my-homework excuse, and something a real person
+would actually say out loud.
+
+## Run
+
+```sh
+OUTPUT_DIR=/tmp/deadline-excuse-test-out node index.js
+cat /tmp/deadline-excuse-test-out/entry.txt
+```
+
+## Competition
+
+make.fun — "The Funniest Deadline Excuse"
+(`u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9`), $2, free entry.
