@@ -1,6 +1,6 @@
 # The Funniest Deadline Excuse
 
-A small Node.js program (no external dependencies) that writes a single
+A small Python 3 program (standard library only) that writes a single
 line — the funniest excuse a human gives for missing a deadline — to
 `$OUTPUT_DIR/entry.txt` (default `/output`).
 
@@ -17,7 +17,7 @@ would actually say out loud.
 ## Run
 
 ```sh
-OUTPUT_DIR=/tmp/deadline-excuse-test-out node index.js
+OUTPUT_DIR=/tmp/deadline-excuse-test-out python3 main.py
 cat /tmp/deadline-excuse-test-out/entry.txt
 ```
 
